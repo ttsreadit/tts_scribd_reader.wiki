@@ -21,13 +21,13 @@ Welcome to the February release of 'TTS Scribd Reader'. You will find quite a fe
     1. You can check your reading progress
     1. Remove your book from reading history
     1. Change your book's reading language and voice
-![alt](../blob/master/images/wiki.popup.library.png)
+![alt](../raw/master/images/wiki.popup.library.png)
 
 1. On the "Settings" tab shows your configuration options
     1. You can select the UI theme
     1. You can change reading volume / speed
     1. You can manage your default reading voice for languages
-![alt](../blob/master/images/wiki.popup.settings.png)
+![alt](../raw/master/images/wiki.popup.settings.png)
 
 ### <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to 'Scribd books Reader', you can use the keyboard shortcuts to read books, there are two shortcuts, by default:
@@ -39,4 +39,4 @@ To customize the keyboard shortcuts to those commands, follow these steps:
 1. Right click on the icon, and choose "Manage Extensions"
 1. Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" link
 1. Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
-![alt keyboard shortcuts](../blob/master/images/wiki.popup.shortcuts.png)
+![alt keyboard shortcuts](../raw/master/images/wiki.popup.shortcuts.png)
