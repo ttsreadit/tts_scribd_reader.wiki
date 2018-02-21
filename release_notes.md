@@ -12,7 +12,7 @@ Welcome to the February release of 'TTS Scribd Reader'. You will find quite a fe
 1. Hover your mouse over the icon, it will expand a tools box automatically
 1. Click on the 'Play' button to read your e-book
 1. You can control your listening, such as previous/next page, previous/next sentence
-![alt change translation language](../blob/master/images/wiki.control.box.png)
+![alt change translation language](../raw/master/images/wiki.control.box.png)
 
 ### <a name="Reader_Popup_window">TTS Scribd Reader Popup Window</a>
 1. Launch your Chrome browser, you can see 'TTS Scribd Reader' extension icon on the top right corner of window
